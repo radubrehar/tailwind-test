@@ -1,4 +1,4 @@
-@import "tailwindcss/theme.css" prefix(twa) source(none);
-@import "tailwindcss/utilities.css" prefix(twa) source(none);
+@import "tailwindcss/theme.css" prefix(twa) source(none) layer(custom);
+@import "tailwindcss/utilities.css" prefix(twa) source(none) layer(custom);
 
 @source './';
